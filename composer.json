@@ -1,0 +1,20 @@
+{
+    "name": "dabory/news-views",
+    "description": "Complete Dabory news Blade views",
+    "type": "library",
+    "license": "proprietary",
+    "version": "1.0.1",
+    "extra": {
+        "dbrx": {
+            "contract": 1,
+            "views": "resources/views/news"
+        }
+    },
+    "archive": {
+        "exclude": [
+            "/artifacts",
+            "/bin",
+            "/tests"
+        ]
+    }
+}

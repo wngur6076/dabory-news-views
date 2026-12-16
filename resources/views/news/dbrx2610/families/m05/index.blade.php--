@@ -1,0 +1,24 @@
+@php
+    $publishedSections = $publishedSections ?? new \App\Services\NewsPublishedSections();
+    $m05MainSections = collect([
+        'hero' => ['view' => 'hero', 'order' => 100],
+        'editor-picks' => ['view' => 'editors', 'order' => 200],
+        'breaking' => ['view' => 'hero', 'order' => 300],
+        'season' => ['view' => 'season', 'order' => 400],
+        'banner-strip' => ['view' => 'editors', 'order' => 410],
+        'news-feed' => ['view' => 'feed', 'order' => 500],
+        'photo-hot' => ['view' => 'media', 'order' => 600],
+        'video-news' => ['view' => 'media', 'order' => 600],
+    ])->filter(function ($section, $key) use ($publishedSections) {
+        return $key === 'news-feed'
+            ? $publishedSections->visible('news-feed') || $publishedSections->visible('feed-side-ad') || $publishedSections->visible('most-viewed')
+            : $publishedSections->visible($key);
+    })->sortBy(function ($section) {
+        return $section['order'];
+    });
+@endphp
+<div class="m63-main m05-home dbr-news-width" @if($publishedSections->configured()) data-published-sections @endif>
+    @foreach($m05MainSections as $m05SectionKey => $m05Section)
+        @include('front.dabory.pro.news.dbrx2610.families.m05.sections.' . $m05Section['view'])
+    @endforeach
+</div>

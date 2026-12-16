@@ -1,0 +1,7 @@
+@php($publishedSections = $publishedSections ?? new \App\Services\NewsPublishedSections())
+<div class="m01 m62-main dbr-news-width" @if($publishedSections->configured()) data-published-sections @endif>
+    @include('front.dabory.pro.news.dbrx2610.families.m01.sections.lead')
+    @include('front.dabory.pro.news.dbrx2610.families.m01.sections.grid')
+    @include('front.dabory.pro.news.dbrx2610.families.m01.sections.bottom')
+    @include('front.dabory.pro.news.dbrx2610.families.m01.sections.photo')
+</div>

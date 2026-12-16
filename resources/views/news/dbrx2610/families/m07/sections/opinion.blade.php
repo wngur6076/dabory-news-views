@@ -1,0 +1,17 @@
+@component('front.dabory.pro.news.dbrx2610.partials.section', ['key' => 'opinion', 'class' => 'm07-opinion', 'tag' => 'section', 'kind' => 'news', 'order' => '110', 'name' => '지금 뜨는 뉴스', 'limit' => '8', 'publishedSections' => $publishedSections])
+        <h2 class="m07-heading">{{ $m07Caption('opinion', '지금 뜨는 뉴스', ['칼럼']) }}</h2>
+        @if($publishedSections->widgetHtml('opinion') !== null)
+            {!! $publishedSections->widgetHtml('opinion') !!}
+        @else
+        @php($trendingPosts = $publishedSections->posts('opinion', $homeSections['opinion']->take(8)))
+        <div class="m07-trending-pages" data-m07-filter data-m07-limit="{{ $trendingPosts->count() }}" data-m07-page-size="4">
+        @foreach($trendingPosts as $post)
+            <article data-m07-card="" @if($loop->index >= 4) hidden @endif>
+                <span class="m07-ranking__number">{{ $loop->iteration }}</span>
+                <div><h3><a href="{{ $newsUrl($post) }}">{{ $post['PostTitle'] }}</a></h3><small>{{ $post['Reporter'] ?? '' }}</small></div>
+            </article>
+        @endforeach
+        @include('front.dabory.pro.news.dbrx2610.families.m07.partials.pager')
+        </div>
+        @endif
+    @endcomponent
