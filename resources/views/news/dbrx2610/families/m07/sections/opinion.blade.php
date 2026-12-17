@@ -7,8 +7,12 @@
         <div class="m07-trending-pages" data-m07-filter data-m07-limit="{{ $trendingPosts->count() }}" data-m07-page-size="4">
         @foreach($trendingPosts as $post)
             <article data-m07-card="" @if($loop->index >= 4) hidden @endif>
-                <span class="m07-ranking__number">{{ $loop->iteration }}</span>
-                <div><h3><a href="{{ $newsUrl($post) }}">{{ $post['PostTitle'] }}</a></h3><small>{{ $post['Reporter'] ?? '' }}</small></div>
+                <div class="m07-trending-copy">
+                    <h3><a href="{{ $newsUrl($post) }}">@if(!empty($post['Category']))<span>{{ $post['Category'] }}</span> @endif{{ $post['PostTitle'] }}</a></h3>
+                    <p>{{ $post['PostExcerpt'] ?? '' }}</p>
+                    <small>{{ $post['Reporter'] ?? '' }}</small>
+                </div>
+                <a class="m07-trending-image" href="{{ $newsUrl($post) }}" aria-label="{{ $post['PostTitle'] }}"><img src="{{ $imageUrl($post) }}" alt="" width="90" height="90" loading="lazy"></a>
             </article>
         @endforeach
         @include('front.dabory.pro.news.dbrx2610.families.m07.partials.pager')

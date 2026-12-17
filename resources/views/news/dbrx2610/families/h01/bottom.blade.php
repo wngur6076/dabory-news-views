@@ -31,5 +31,8 @@
             @endif
             @endif
         </div>
+		<!--<div class="poweredby">
+			Powered by <strong>SunMedia</strong>
+		</div>-->
     </div>
 @endcomponent
