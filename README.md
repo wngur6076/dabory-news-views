@@ -1,6 +1,6 @@
 # Dabory news views
 
-`dabory/news-views` packages the complete Dabory news Blade views. Install it in each theme’s own `vendor` directory. The current package version is **1.0.1**.
+`dabory/news-views` packages the complete Dabory news Blade views. Install it in each theme’s own `vendor` directory. The current package version is **1.0.2**.
 
 ## Contents
 

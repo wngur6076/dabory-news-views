@@ -3,7 +3,7 @@
     "description": "Complete Dabory news Blade views",
     "type": "library",
     "license": "proprietary",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "extra": {
         "dbrx": {
             "contract": 1,
