@@ -66,7 +66,10 @@
                     @endif
                 </div>
                 <a href="{{ route('index') }}" class="h08-footer-logo"><img src="{{ $h08FooterLogo }}" alt="{{ $newsUi['PublicationName'] ?? env('APP_NAME') }} 홈" loading="lazy"></a>
-            </div>
+				<div class="poweredby">
+					Powered by <strong><span class="blue">Sun</span><span class="red">M</span>edia</strong>
+				</div>
+            </div>			
         </div>
     </div>
 @endcomponent

@@ -34,6 +34,9 @@
                     @endif
                 @endif
             </div>
+			<div class="poweredby">
+				Powered by <strong><span class="blue">Sun</span><span class="red">M</span>edia</strong>
+			</div>
         </div>
     </div>
 	</div>

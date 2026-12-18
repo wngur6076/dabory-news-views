@@ -39,6 +39,9 @@
                 @endif
             @endif
         </div>
+		<div class="poweredby">
+			Powered by <strong><span class="blue">Sun</span><span class="red">M</span>edia</strong>
+		</div>
         <a href="{{ route('index') }}" class="h07-footer-logo"><img src="{{ $h07FooterLogo }}" alt="{{ $newsUi['PublicationName'] ?? env('APP_NAME') }} 홈" loading="lazy"></a>
     </div>
     <!--<div class="h07-width h07-footer-end"><a href="#h07-top">맨 위로 ↑</a></div>-->

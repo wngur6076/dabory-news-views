@@ -30,7 +30,10 @@
                     @endif
                 @endif
             </div>
-        </div>
+			<div class="poweredby">
+				Powered by <strong><span class="blue">Sun</span><span class="red">M</span>edia</strong>
+			</div>
+        </div>		
         <div class="h05-footer__bottom"><span>{{-- $newsUi['PublicationName'] ?? env('APP_NAME') --}}</span><a href="#h05-top">맨 위로 ↑</a></div>
     </div>
 @endcomponent

@@ -74,9 +74,6 @@
     <link rel="stylesheet" href="{{ $themeCssUrl }}">
     @stack('vue')
     @stack('css')
-	<style>
-		.poweredby {position:absolute; bottom:20px; right:10px; text-align:right;}
-	</style>
 </head>
 <body class="dbr-news-site news-header-{{ $newsUi['TopBottomFamily'] }} news-main-{{ $newsUi['MainFamily'] }}{{ request()->is('/') ? ' news-page-home' : (request()->is('list-webzine', 'list-text') ? ' news-page-list' : '') }}" data-media-url="{{ env('MEDIA_URL') }}" data-coming-soon-image="{{ $newsUi['FallbackImage'] }}">
     {!! $trackingHtml['BodyHtml'] ?? '' !!}
